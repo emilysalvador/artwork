@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Paper in Motion. Eight works in paint, paper and twine, from Watermelon Summer to Handprint.">
+<title>Paper in Motion</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a id="home" href="#start" aria-label="Paper in Motion, back to the opening"><span aria-hidden="true">Paper in Motion</span></a>
+<button id="indexBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h7v7H2zM15 2h7v7h-7zM2 15h7v7H2zM15 15h7v7h-7z"/></svg>Works index</button>
+</header>
+<main>
+<section id="start" class="hero wall">
+<div class="title">
+<p class="eyebrow">An exhibition in eight works</p>
+<h1>Paper <span><em>in</em> Motion</span>
+</h1><a href="#w2" class="action" id="begin"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v19m-7-7 7 7 7-7"/></svg></span>Explore the works</a>
+</div>
+<figure class="work" id="w1">
+</figure><a class="mobileNext" href="#w2">Explore the works<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v19m-7-7 7 7 7-7"/></svg></a>
+</section>
+<div class="room">
+<figure class="work" id="w2">
+</figure>
+<figure class="work" id="w3">
+</figure>
+</div>
+<div class="room reverse wall">
+<figure class="work" id="w4">
+</figure>
+<figure class="work" id="w5">
+</figure>
+</div>
+<div class="last">
+<figure class="work" id="w6">
+</figure>
+</div>
+<section class="finale wall" aria-label="Sculpture">
+<figure id="w7" class="work">
+<div class="stand"><canvas tabindex="0" aria-label="Pink paper sculpture. Drag or use arrow keys to rotate." role="img" id="bag"></canvas>
+</div>
+<button id="openModel" class="label" aria-haspopup="dialog">
+</button>
+<div class="tools">
+<div class="controls" id="orbit">
+</div>
+</div>
+</figure>
+</section>
+<section class="wall endwall" id="handprint" aria-label="Handprint">
+<figure class="work" id="w8">
+</figure>
+</section>
+</main>
+<footer><span>Paper in Motion</span><a href="#start" id="back">Back to top <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22V2M5 9l7-7 7 7"/></svg></a>
+</footer>
+<dialog id="index" aria-labelledby="indTitle">
+<div class="bar">
+<h2 id="indTitle">Works index</h2>
+<button class="close" aria-label="Close index" autofocus><span>Close</span>
+</button>
+</div>
+<div class="grid">
+</div>
+</dialog>
+<dialog id="viewer" aria-labelledby="viewTitle">
+<div class="bar">
+<h2 id="viewTitle" aria-live="polite">
+</h2>
+<button class="close" aria-label="Close viewer" autofocus><span>Close</span>
+</button>
+</div>
+<div class="zoomzone" tabindex="0" aria-label="Artwork detail"><img id="detail" alt="">
+<div class="stand" hidden><canvas id="bigBag" aria-label="Drag or use arrow keys to turn the folded paper sculpture" role="img" tabindex="0"></canvas>
+</div>
+</div>
+<p class="note" hidden>3D reconstruction from video. Unseen surfaces, folds and twine are approximate.</p>
+<div class="bottom">
+<button id="prev" aria-label="Previous work" class="row"><span>Previous</span>
+</button>
+<div id="zoom" class="controls">
+<button id="minus" aria-label="Zoom out">
+</button><span class="zoomvalue" aria-live="polite">100%</span>
+<button id="plus" aria-label="Zoom in">
+</button>
+<button id="fit" class="text">Fit</button>
+</div>
+<div id="bigOrbit" class="controls" hidden>
+</div>
+<button id="next" aria-label="Next work" class="row"><span>Next</span>
+</button>
+</div>
+</dialog>
+<script src="assets/sculpture.js">
+</script>
+<script src="gallery.js">
+</script>
+</body>
+</html>
